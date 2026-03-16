@@ -1,0 +1,37 @@
+bryson@bryson-Nitro-15:~/dev/week-3/assignment17PM$ uv run partB/linear_algebra_exercises.py
+=== Task 1: Matrix Operations ===
+Matrix A:
+[[2 1 3]
+ [1 4 1]
+ [3 1 2]]
+Determinant of A: -18.0000
+Inverse of A:
+[[-0.38888889 -0.05555556  0.61111111]
+ [-0.05555556  0.27777778 -0.05555556]
+ [ 0.61111111 -0.05555556 -0.38888889]]
+Eigenvalues: [-1.  6.  3.]
+Eigenvectors:
+[[ 7.07106781e-01 -5.77350269e-01  4.08248290e-01]
+ [-7.91194299e-17 -5.77350269e-01 -8.16496581e-01]
+ [-7.07106781e-01 -5.77350269e-01  4.08248290e-01]]
+A @ A_inv equals identity matrix: True
+
+==================================================
+
+=== Task 2: Linear System Solution ===
+System matrix A:
+[[2 3]
+ [4 1]]
+Right-hand side vector b: [ 8 10]
+Solution (x, y): [2.2 1.2]
+Verification A @ x: [ 8. 10.]
+Matches b: True
+
+==================================================
+
+=== Task 3: SVD Research ===
+np.linalg.svd() is Singular Value Decomposition, a fundamental matrix factorization technique.
+In machine learning, SVD is widely used for dimensionality reduction by capturing the most important
+patterns in data through singular values. It's essential in recommendation systems for collaborative
+filtering, where it helps identify latent features between users and items, and in PCA for feature extraction.
+bryson@bryson-Nitro-15:~/dev/week-3/assignment17PM$ 

@@ -1,0 +1,40 @@
+=== High-Performance Outlier Detection and Imputation ===
+Creating sample 2D array with outliers...
+Original array:
+[[  1.   2.   3.   4.]
+ [  2.   3. 100.   5.]
+ [  3.   4.   5.   6.]
+ [  4.   5.   6.   7.]
+ [  5. -50.   7.   8.]
+ [  6.   7.   8.   9.]]
+Array shape: (6, 4)
+
+Array after outlier imputation:
+[[1.  2.  3.  4. ]
+ [2.  3.  6.5 5. ]
+ [3.  4.  5.  6. ]
+ [4.  5.  6.  7. ]
+ [5.  3.5 7.  8. ]
+ [6.  7.  8.  9. ]]
+
+Testing with NaN values...
+Array with NaN:
+[[  1.   2.   3.   4.]
+ [  2.   3. 100.   5.]
+ [  3.  nan   5.   6.]
+ [  4.   5.   6.   7.]
+ [  5. -50.   7.   8.]
+ [  6.   7.   8.   9.]]
+Imputed array (NaN preserved):
+[[1.  2.  3.  4. ]
+ [2.  3.  6.5 5. ]
+ [3.  nan 5.  6. ]
+ [4.  5.  6.  7. ]
+ [5.  3.  7.  8. ]
+ [6.  7.  8.  9. ]]
+
+Function successfully handles:
+- Vectorized operations (no explicit Python loops)
+- NaN values gracefully
+- Column-wise outlier detection and imputation
+- High performance using NumPy operations

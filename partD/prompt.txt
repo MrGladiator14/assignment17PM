@@ -1,0 +1,11 @@
+Objective: Write a high-performance NumPy function to detect and impute outliers using the Interquartile Range (IQR) 
+method.
+Technical Requirements:
+Input: A 2D NumPy array arr.
+Logic: 
+1. Calculate $Q1$ (25th percentile) and $Q3$ (75th percentile) for each column.
+2. Compute $IQR = Q3 - Q1$.
+3. Define outliers as values outside the range $[Q1 - 1.5 \times IQR, \,\, Q3 + 1.5 \times IQR]$.
+Action: Replace detected outliers with the median of their respective column.
+Constraints: Use vectorized operations (avoid explicit Python loops over columns) and ensure the function handles NaN values gracefully if possible.
+Output: Provide the Python function and a brief usage example with a sample 2D array.
